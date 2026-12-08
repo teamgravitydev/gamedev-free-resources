@@ -71,6 +71,7 @@ Didn't find what you were looking for? Try one of our other repos!
 - [Low poly simple nature pack](https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-simple-nature-pack-162153) -  Low-poly nature pack for Unity.  
 - [Low poly tree package](https://assetstore.unity.com/packages/3d/vegetation/trees/low-poly-tree-pack-57866) -  Collection of low-poly 3D tree models that can be used in Unity game development projects.  
 - [Lowpoly cowboy character](https://assetstore.unity.com/packages/3d/characters/humanoids/lowpoly-cowboy-rio-288965) -  High quality low-polygon cowboy, perfectly optimized for mobile games.  
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - Thousands of free CC0 1.0 GLB 3D models across 38 categories (characters, vehicles, buildings, props), downloadable with no login required.  
 - [Olympic park stadium](https://www.unrealengine.com/marketplace/en-US/product/olympic-park-handball-stadium) -  3D model of an Olympic Park handball stadium that can be used in your Unreal Engine game projects.  
 - [Polygon trees](https://assetstore.unity.com/packages/3d/vegetation/trees/polygon-trees-224068) -  Trees high-quality assets in a variety of styles.  
 - [Realistic tree](https://assetstore.unity.com/packages/3d/vegetation/trees/realistic-tree-9-rainbow-tree-54622) -  3D model of a rainbow tree.  
