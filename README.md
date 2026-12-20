@@ -265,7 +265,8 @@ Didn't find what you were looking for? Try one of our other repos!
 - [FreeMusicArchive](https://freemusicarchive.org/) - Large collection of free, licensed music for various creative projects.  
 - [Incompetech](https://incompetech.com/music/) - Kevin MacLeod's website offering a vast library of free, royalty-free music for creators.  
 - [Icons8](https://icons8.com/music) - Offers a selection of royalty-free music alongside other creative assets like icons and illustrations.  
-- [Musopen](https://musopen.org/#google_vignette) - Non-profit organization offering free public domain recordings, sheet music, and educational resources for classical music.  
+- [Musopen](https://musopen.org/#google_vignette) - Non-profit organization offering free public domain recordings, sheet music, and educational resources for classical music.
+- [SFXORIA](https://sfxoria.com/) - 10,000+ free sound effects for games, films and creative projects. Free for commercial use, no attribution required. Free account required for downloads.  
 - [UISounds](http://raisedbeaches.com/octave/index.html) - Free library of user interface sound effects for web and mobile applications.  
 - [ZapsPlat](https://www.zapsplat.com/) -  Offers free high-quality sound effects categorized for easy browsing.  
 
