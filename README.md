@@ -249,6 +249,7 @@ Didn't find what you were looking for? Try one of our other repos!
 ## 🔊 Audio  
 
 ### OST  
+- [Free Studio Packs (CC0)](https://github.com/haidood/free-studio-packs-cc0) - Public domain CC0 repository with 50 original MIDI clips, REAPER mix templates, 16 stereo convolution impulse responses, and a 45-WAV drum kit.  
 - [FreePD](https://freepd.com/) - Royalty-free public domain music library.  
 - [FreeSound](https://freesound.org/) - Large community-driven library of free sound effects and music for various uses.  
 - [GameSounds](https://gamesounds.xyz/#google_vignette) - Collection of free sound effects specifically designed for game development.  
